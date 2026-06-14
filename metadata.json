@@ -1,0 +1,6 @@
+{
+  "name": "CueCall",
+  "description": "A scheduled automatic caller app that automatically opens the default phone dialer to call a contact at a scheduled time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
