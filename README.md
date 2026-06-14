@@ -6,18 +6,18 @@ Whether it's ensuring you don't miss an important daily standup, reminding an el
 
 # Screenshots
 
-<table align="center">
-<tr>
-<td><img src="screenshots/1.jpg" width="250"/></td>
-<td><img src="screenshots/2.jpg" width="250"/></td>
-<td><img src="screenshots/3.jpg" width="250"/></td>
-</tr>
-<tr>
-<td></td>
-<td><img src="screenshots/4.jpg" width="250"/></td>
-<td><img src="screenshots/5.jpg" width="250"/></td>
-</tr>
-</table>
+<div align="center">
+
+<img src="screenshots/1.jpg" width="30%" />
+<img src="screenshots/2.jpg" width="30%" />
+<img src="screenshots/3.jpg" width="30%" />
+
+<br><br>
+
+<img src="screenshots/4.jpg" width="30%" />
+<img src="screenshots/5.jpg" width="30%" />
+
+</div>
 
 
 ## Features
